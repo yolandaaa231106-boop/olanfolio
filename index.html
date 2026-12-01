@@ -1,0 +1,431 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yolanda | Personal Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">OLAN<span>FOLIO.</span></a>
+
+      <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="nav-button">
+        Let's Talk <i class="fas fa-arrow-right"></i>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+
+        <h1>Hello, I'm<br /><span>Yolanda</span></h1>
+
+        <h2>Informatics Student | Web Development Enthusiast</h2>
+
+        <p>
+          Saya adalah mahasiswa Teknik Informatika di Universitas
+          Teknologi Mataram yang tertarik mempelajari pemrograman,
+          pengembangan website, desain antarmuka, dan dunia digital.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#about" class="btn-primary">
+            Explore My Profile <i class="fas fa-arrow-right"></i>
+          </a>
+
+          <a href="#contact" class="btn-outline">Contact Me</a>
+          <a href="Yolanda_CV.pdf" class="btn-primary" download>
+    <i class="fas fa-download"></i>
+    Download My CV
+</a>
+        </div>
+
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+          <a href="#" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+
+          <a href="https://www.instagram.com/youlandaaaa__/" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-bg"></div>
+
+        <img
+          src="assets/images/profile.jpg.jpeg"
+          alt="Foto profil Yolanda"
+          onerror="
+            this.style.display = 'none';
+            this.nextElementSibling.style.display = 'grid';
+          "
+        />
+
+        <div class="photo-placeholder">
+          <i class="fas fa-user"></i>
+          <span>Ganti dengan foto profil</span>
+        </div>
+
+        <div class="floating-card">
+          <i class="fas fa-graduation-cap"></i>
+          <div>
+            <strong>Informatics Student</strong>
+            <small>Technology Enthusiast</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-heading">
+        <span>ABOUT ME</span>
+        <h2>Discover My <strong>Profile</strong></h2>
+        <p>
+          Mengenal lebih dekat profil, perjalanan, dan bidang
+          keahlian saya.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-info">
+          <h3>Mahasiswa Teknik Informatika yang tertarik pada teknologi digital.</h3>
+
+          <p>
+            Saya adalah mahasiswa Teknik Informatika di Universitas
+            Teknologi Mataram. Saya senang mempelajari hal baru di
+            bidang teknologi informasi, khususnya pemrograman dan
+            pengembangan website.
+          </p>
+
+          <p>
+            Saya juga tertarik pada pembuatan konten digital,
+            desain visual, dan pengembangan ide kreatif menjadi
+            karya yang bermanfaat.
+          </p>
+
+          <a href="#" class="btn-primary">
+            Download CV <i class="fas fa-download"></i>
+          </a>
+        </div>
+
+        <div class="about-details">
+          <div class="detail-item">
+            <i class="fas fa-user"></i>
+            <div>
+              <small>Nama Lengkap</small>
+              <strong>Yolanda</strong>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <i class="fas fa-briefcase"></i>
+            <div>
+              <small>Profesi</small>
+              <strong>Mahasiswa</strong>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <small>Pendidikan</small>
+              <strong>S1 Teknik Informatika</strong>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <small>Lokasi</small>
+              <strong>Mataram, Indonesia</strong>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <small>Email</small>
+              <strong>yolandaaa231106@gmail.com</strong>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <i class="fas fa-globe"></i>
+            <div>
+              <small>Website</small>
+              <strong>Olan.space</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-heading">
+        <span>MY EXPERTISE</span>
+        <h2>My <strong>Skills</strong></h2>
+        <p>Kompetensi dan bidang keahlian yang saya kembangkan.</p>
+      </div>
+
+      
+<div class="research-grid">
+  <article class="research-card">
+    <div class="research-icon">
+      <i class="fas fa-laptop"></i>
+    </div>
+
+    <span>PERSONAL WEBSITE</span>
+    <h3>Olan.space — Personal Website</h3>
+
+    <p>
+      Pengembangan konsep website pribadi untuk
+      menampilkan profil, informasi, dan karya digital.
+    </p>
+
+    <a href="#contact">
+      More Information <i class="fas fa-arrow-right"></i>
+    </a>
+  </article>
+
+  <article class="research-card">
+    <div class="research-icon">
+      <i class="fas fa-mobile-alt"></i>
+    </div>
+
+    <span>UI/UX DESIGN</span>
+    <h3>Rentify — Rental Application</h3>
+
+    <p>
+      Perancangan antarmuka aplikasi penyewaan
+      dengan memperhatikan alur transaksi dan
+      pengalaman pengguna.
+    </p>
+
+    <a href="#contact">
+      More Information <i class="fas fa-arrow-right"></i>
+    </a>
+  </article>
+
+  <article class="research-card">
+    <div class="research-icon">
+      <i class="fas fa-photo-video"></i>
+    </div>
+
+    <span>DIGITAL CONTENT</span>
+    <h3>Beauty & Lifestyle Content</h3>
+
+    <p>
+      Kumpulan karya konten digital yang berfokus
+      pada beauty, skincare, makeup, dan lifestyle
+      melalui konsep visual kreatif.
+    </p>
+
+    <a href="https://www.instagram.com/youlandaaaa__/"
+       target="_blank" rel="noopener noreferrer">
+      View Instagram <i class="fas fa-arrow-right"></i>
+    </a>
+  </article>
+</div>
+
+    </div>
+  </section>
+
+  <section class="section experience" id="experience">
+    
+<div class="timeline">
+  <article class="timeline-item">
+    <span class="timeline-date">Saat Ini</span>
+    <h3>Mahasiswa S1 Teknik Informatika</h3>
+    <h4>Universitas Teknologi Mataram</h4>
+    <p>
+      Sedang menempuh pendidikan Sarjana Teknik Informatika
+      dengan mempelajari pemrograman, sistem komputer,
+      pengembangan web, serta teknologi kecerdasan buatan.
+    </p>
+  </article>
+
+  <article class="timeline-item">
+    <span class="timeline-date">Pengalaman Digital</span>
+    <h3>Independent Content Creator</h3>
+    <h4>Beauty, Lifestyle & Social Media</h4>
+    <p>
+      Mengembangkan konten digital seputar beauty dan lifestyle,
+      mulai dari mencari ide, menyusun konsep visual,
+      membuat video, hingga mengedit dan mempublikasikan
+      konten di media sosial.
+    </p>
+  </article>
+
+  <article class="timeline-item">
+    <span class="timeline-date">Pengembangan Mandiri</span>
+    <h3>Web Development & UI/UX Projects</h3>
+    <h4>Proyek Perkuliahan dan Pengembangan Diri</h4>
+    <p>
+      Mengembangkan website pribadi dan merancang konsep
+      antarmuka aplikasi dengan menerapkan dasar HTML,
+      CSS, serta prinsip UI/UX.
+    </p>
+  </article>
+</div>
+
+    </div>
+  </section>
+
+  <section class="section research" id="research">
+    
+<div class="research-grid">
+  <article class="research-card">
+    <div class="research-icon">
+      <i class="fas fa-laptop"></i>
+    </div>
+
+    <span>PERSONAL WEBSITE</span>
+    <h3>OLAN.SPACE — Personal Portfolio</h3>
+
+    <p>
+      Website portofolio pribadi yang dikembangkan
+      menggunakan HTML, CSS, dan JavaScript untuk
+      menampilkan profil, kemampuan, serta karya digital.
+    </p>
+
+    <a href="#home">View Project <i class="fas fa-arrow-right"></i></a>
+  </article>
+
+  <article class="research-card">
+    <div class="research-icon">
+      <i class="fas fa-mobile-alt"></i>
+    </div>
+
+    <span>UI/UX DESIGN</span>
+    <h3>Rentify — Rental Application</h3>
+
+    <p>
+      Perancangan antarmuka aplikasi penyewaan barang
+      dengan memperhatikan alur transaksi, kemudahan
+      penggunaan, dan pengalaman pengguna.
+    </p>
+
+    <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+  </article>
+
+  <article class="research-card">
+    <div class="research-icon">
+      <i class="fas fa-camera"></i>
+    </div>
+
+    <span>DIGITAL CONTENT</span>
+    <h3>Beauty & Lifestyle Content</h3>
+
+    <p>
+      Karya konten digital seputar beauty dan lifestyle,
+      mencakup pembuatan konsep, pengambilan video,
+      editing, serta publikasi di media sosial.
+    </p>
+
+    <a href="https://www.instagram.com/youlandaaaa__/" target="_blank">View Project <i class="fas fa-arrow-right"></i></a>
+  </article>
+</div>
+
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    
+<div class="container">
+  <div class="contact-box">
+    <span>GET IN TOUCH</span>
+    <h2>Let's Work Together</h2>
+
+    <p>
+      Terbuka untuk bertukar ide, belajar bersama,
+      dan berkolaborasi dalam bidang teknologi serta
+      konten digital.
+    </p>
+
+<div class="contact-social">
+  <a href="https://www.instagram.com/youlandaaaa__/" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-instagram"></i>
+    Instagram
+  </a>
+
+  <a href="https://www.tiktok.com/@yolanda231106" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-tiktok"></i>
+    TikTok
+  </a>
+
+  <a href="mailto:yolandaaa231106@gmail.com">
+    <i class="fas fa-envelope"></i>
+    Email
+  </a>
+</div>
+
+
+    <a href="mailto:yolandaaa231106@gmail.com" class="btn-primary">
+      Contact Me <i class="fas fa-paper-plane"></i>
+    </a>
+  </div>
+</div>
+
+    </div>
+  </section>
+
+  <footer>
+    
+<div class="footer-social">
+  <a href="https://www.instagram.com/youlandaaaa__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@yolanda231106" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="mailto:yolandaaa231106@gmail.com" aria-label="Email">
+    <i class="fas fa-envelope"></i>
+  </a>
+</div>
+
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
